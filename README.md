@@ -11,13 +11,19 @@ Use it when you want local models to appear automatically in Pi Roam's model pic
 
 ## Install
 
-With Pi Roam 1.10.0 or a compatible later release, install the npm package:
+With Pi Roam 1.10.0 or a compatible later release, install the npm package. Pi Roam needs npm available to its Node runtime:
 
 ```sh
 pi-roam plugin install npm:@modelspoke/provider-pi-roam
 ```
 
-You can also use **Plugins → Add plugin** with `npm:@modelspoke/provider-pi-roam`.
+If npm is unavailable to your Pi’s runtime, use the Git source instead:
+
+```sh
+pi-roam plugin install git:github.com/americanjeff/modelspoke-pi-roam
+```
+
+You can also use **Plugins → Add plugin** with either source.
 
 ## Use
 
