@@ -17,11 +17,13 @@ With Pi Roam 1.10.0 or a compatible later release, install the npm package. Pi R
 pi-roam plugin install npm:@modelspoke/provider-pi-roam
 ```
 
-If npm is unavailable to your Pi’s runtime, use the Git source instead:
+If Pi Roam cannot find npm beside its Node executable, use a Node distribution that includes npm and restart Pi. If npm is available on `PATH`, you can also try the Git source:
 
 ```sh
 pi-roam plugin install git:github.com/americanjeff/modelspoke-pi-roam
 ```
+
+Git installation also uses npm on `PATH` for this package’s `package.json` dependencies.
 
 You can also use **Plugins → Add plugin** with either source.
 
