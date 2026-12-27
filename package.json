@@ -1,6 +1,6 @@
 {
 	"name": "@modelspoke/provider-pi-roam",
-	"version": "0.2.0",
+	"version": "0.2.1",
 	"description": "Modelspoke model discovery and configuration for Pi Roam",
 	"license": "MIT",
 	"author": "American Jeff",

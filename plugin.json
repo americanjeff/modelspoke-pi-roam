@@ -1,7 +1,7 @@
 {
 	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
 	"name": "modelspoke.roam",
-	"version": "0.2.0",
+	"version": "0.2.1",
 	"title": "Modelspoke for Pi Roam",
 	"description": "Discover local models and configure reasoning, context, and compatibility for Pi Roam through modelspoke's discovery and canonicalization modules.",
 	"requires": ["pi.providers", "pi.auth", "pi.secrets"]

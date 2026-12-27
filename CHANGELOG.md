@@ -1,3 +1,7 @@
+## [0.2.1] - 2026-12-27
+
+- Add automated npm publishing through GitHub Actions trusted publishing.
+
 ## [0.2.0]
 
 ### Added
