@@ -12,7 +12,7 @@ describe("catalog URLs", () => {
 	it("rejects credentials, queries, fragments, and unsupported protocols", () => {
 		for (const value of [
 			"https://user:pass@models.example.org",
-			"https://models.example.org/v1?token=secret",
+			"https://models.example.org/v1?query=secret",
 			"https://models.example.org/v1#secret",
 			"file:///tmp/models",
 		]) {

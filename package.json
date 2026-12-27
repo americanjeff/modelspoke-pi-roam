@@ -4,6 +4,27 @@
 	"description": "Modelspoke model discovery and configuration for Pi Roam",
 	"license": "MIT",
 	"author": "American Jeff",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/americanjeff/modelspoke-pi-roam.git"
+	},
+	"homepage": "https://github.com/americanjeff/modelspoke-pi-roam",
+	"bugs": {
+		"url": "https://github.com/americanjeff/modelspoke-pi-roam/issues"
+	},
+	"files": [
+		"*.ts",
+		"*.tsx",
+		"assets/logo",
+		"licenses",
+		"vendor",
+		"plugin.json",
+		"tsconfig.json",
+		"README.md",
+		"CHANGELOG.md",
+		"LICENSE",
+		"NOTICE.md"
+	],
 	"keywords": [
 		"pi-roam",
 		"pi-roam-plugin",

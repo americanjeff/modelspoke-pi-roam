@@ -4,7 +4,7 @@ This plugin adapts and vendors the following works.
 
 ## modelspoke
 
-The pure discovery, metadata, URL, and canonicalization modules under `vendor/modelspoke/` are adapted from [modelspoke](https://www.npmjs.com/package/modelspoke), copyright 2026 American Jeff, under the MIT License. The local source was `/home/jlb/dev/tools/agent-stuff/modelspoke`.
+The pure discovery, metadata, URL, and canonicalization modules under `vendor/modelspoke/` are adapted from [modelspoke](https://www.npmjs.com/package/modelspoke), copyright 2026 American Jeff, under the MIT License.
 
 Modelspoke's discovery code documents its derivation from `@danielmeneses/pi-llama-swap`, copyright Daniel Meneses, under the Apache License 2.0. The corresponding license text is included in `licenses/Apache-2.0.txt`.
 
